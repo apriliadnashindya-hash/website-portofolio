@@ -141,7 +141,7 @@ export const fallbackData: PortfolioData = {
     { key: "show_experience", value: "TRUE" },
     { key: "show_publications", value: "FALSE" },
     { key: "show_awards", value: "TRUE" },
-    { key: "show_certifications", value: "FALSE" },
+    { key: "show_certifications", value: "TRUE" },
     { key: "default_projects_limit", value: "6" },
   ],
   profile: [
@@ -364,7 +364,18 @@ export const fallbackData: PortfolioData = {
       published: "TRUE",
     },
   ],
-  certifications: [],
+  certifications: [
+    {
+      id: "cert_1",
+      name: "1st Place (Juara 1) - National Infographic Competition, SOLFACTION 35th",
+      issuer: "Keluarga Mahasiswa Ilmu Tanah, Universitas Sebelas Maret",
+      issue_year: "2024",
+      credential_id: "266/UN27.07/KM.04.02/2024",
+      credential_url: "",
+      sort_order: "1",
+      published: "TRUE",
+    },
+  ],
   social_links: [
     {
       id: "soc_1",

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "Portfolio",
   ],
   authors: [{ name: "Apriliadna Shindya Salasa" }],
-  icons: { icon: "/favicon.png" },
+  icons: { icon: "/favicon.svg" },
   openGraph: {
     type: "website",
     url: siteUrl,

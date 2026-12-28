@@ -211,7 +211,7 @@ export default function Home() {
 
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Apriliadna Shindya Salasa home">
-          ANR<span>.</span>
+          SS<span>.</span>
         </a>
         <nav className={mobileMenuOpen ? "site-nav open" : "site-nav"} aria-label="Primary navigation">
           {navItems.map((item) => (
@@ -663,7 +663,7 @@ export default function Home() {
 
       <footer className="site-footer section-shell">
         <div>
-          <a className="wordmark" href="#top">ANR<span>.</span></a>
+          <a className="wordmark" href="#top">SS<span>.</span></a>
           <p>{settings.footer_quote || "Data-driven solutions."}</p>
         </div>
         <div className="footer-links">

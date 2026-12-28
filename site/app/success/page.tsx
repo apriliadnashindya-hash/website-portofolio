@@ -5,7 +5,7 @@ export default function SuccessPage() {
     <main className="success-page">
       <section className="success-card">
         <Link className="wordmark" href="/" aria-label="Apriliadna Shindya Salasa home">
-          ANR<span>.</span>
+          SS<span>.</span>
         </Link>
         <p className="eyebrow">MESSAGE / RECEIVED</p>
         <h1>Thank you for reaching out.</h1>
