@@ -247,8 +247,8 @@ export default function Home() {
             <p className="eyebrow">{profile.eyebrow || "Data · Statistics · Insight"}</p>
             <p className="intro-name">Hello, I&apos;m {profile.full_name}.</p>
             <h1 id="hero-title">
-              I turn messy data into
-              <span>useful intelligence.</span>
+              Turning numbers into
+              <span>clear decisions.</span>
             </h1>
             <p className="role-line" aria-live="polite">
               <span>Currently shaping work as a</span>
