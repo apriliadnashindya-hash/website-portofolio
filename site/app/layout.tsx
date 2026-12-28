@@ -5,45 +5,36 @@ const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
   process.env.URL ||
   process.env.DEPLOY_PRIME_URL ||
-  "https://akbarnurrizqi.dev";
+  "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Akbar Nur Rizqi — Data & AI Portfolio",
+  title: "Apriliadna Shindya Salasa - Statistics & Data Portfolio",
   description:
-    "Portfolio of Akbar Nur Rizqi, an AI engineer and data analyst working across machine learning, computer vision, OCR, and business intelligence.",
+    "Portfolio of Apriliadna Shindya Salasa, a statistics graduate and data analyst skilled in data processing, statistical analysis, and data visualization.",
   keywords: [
-    "Akbar Nur Rizqi",
+    "Apriliadna Shindya Salasa",
+    "Statistics",
     "Data Analyst",
-    "Machine Learning Engineer",
-    "AI Engineer",
-    "Computer Vision",
+    "Power BI",
+    "Data Visualization",
     "Portfolio",
   ],
-  authors: [{ name: "Akbar Nur Rizqi" }],
+  authors: [{ name: "Apriliadna Shindya Salasa" }],
   icons: { icon: "/favicon.png" },
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Akbar Nur Rizqi — Data & AI Portfolio",
+    title: "Apriliadna Shindya Salasa - Statistics & Data Portfolio",
     description:
-      "Data analytics, machine learning, computer vision, and AI engineering projects.",
-    siteName: "Akbar Nur Rizqi Portfolio",
-    images: [
-      {
-        url: "/og.png",
-        width: 1200,
-        height: 630,
-        alt: "Akbar Nur Rizqi — Data & AI Portfolio",
-      },
-    ],
+      "Statistical analysis, data processing, and data visualization projects.",
+    siteName: "Apriliadna Shindya Salasa Portfolio",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Akbar Nur Rizqi — Data & AI Portfolio",
+    card: "summary",
+    title: "Apriliadna Shindya Salasa - Statistics & Data Portfolio",
     description:
-      "Data analytics, machine learning, computer vision, and AI engineering projects.",
-    images: ["/og.png"],
+      "Statistical analysis, data processing, and data visualization projects.",
   },
 };
 

@@ -7,7 +7,6 @@
   NODE_VERSION = "22.13.0"
   PNPM_VERSION = "11.19.0"
   NEXT_TELEMETRY_DISABLED = "1"
-  NEXT_PUBLIC_SITE_URL = "https://akbarnurrizqi.dev"
 
 [[headers]]
   for = "/*"
@@ -15,3 +14,4 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
+

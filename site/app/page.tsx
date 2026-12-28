@@ -210,7 +210,7 @@ export default function Home() {
       </a>
 
       <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="Akbar Nur Rizqi home">
+        <a className="wordmark" href="#top" aria-label="Apriliadna Shindya Salasa home">
           ANR<span>.</span>
         </a>
         <nav className={mobileMenuOpen ? "site-nav open" : "site-nav"} aria-label="Primary navigation">
@@ -244,7 +244,7 @@ export default function Home() {
       <div id="content">
         <section className="hero section-shell" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="eyebrow">{profile.eyebrow || "Data · Intelligence · Vision"}</p>
+            <p className="eyebrow">{profile.eyebrow || "Data · Statistics · Insight"}</p>
             <p className="intro-name">Hello, I&apos;m {profile.full_name}.</p>
             <h1 id="hero-title">
               I turn messy data into
@@ -338,7 +338,7 @@ export default function Home() {
             index="02"
             label="Selected work"
             title="Projects built around real constraints."
-            description="A selection of analytics, machine learning, and computer vision work. Project media and links appear automatically when added to the Sheet."
+            description="A selection of statistics, data analysis, and data visualization work. Project media and links appear automatically when added to the Sheet."
           />
           <div className="filter-row" aria-label="Project filters">
             {projectCategories.map((category) => (
@@ -420,7 +420,7 @@ export default function Home() {
               index="03"
               label="Experience"
               title="Applied work across industry and education."
-              description="Roles spanning AI engineering, analytics, research, and technical mentorship."
+              description="Internships and organizational roles spanning human capital analytics, data analysis, and business development."
             />
             <div className="timeline">
               {data.experience
@@ -595,7 +595,7 @@ export default function Home() {
               <p className="eyebrow">06 · Contact</p>
               <h2>Have a data problem worth solving?</h2>
               <p>
-                I&apos;m open to roles, research collaborations, and projects where analytics or AI can create clear, practical value.
+                I&apos;m open to roles, research collaborations, and projects where data and statistics can create clear, practical value.
               </p>
               <div className="contact-details">
                 {data.contact_items.map((item) => {
@@ -676,7 +676,7 @@ export default function Home() {
             ))}
         </div>
         <div className="footer-meta">
-          <p>{settings.copyright_text || "© 2026 Akbar Nur Rizqi."}</p>
+          <p>{settings.copyright_text || "© 2026 Apriliadna Shindya Salasa."}</p>
           <p>Content synced via Google Sheets</p>
         </div>
       </footer>

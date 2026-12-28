@@ -4,7 +4,7 @@ export default function SuccessPage() {
   return (
     <main className="success-page">
       <section className="success-card">
-        <Link className="wordmark" href="/" aria-label="Akbar Nur Rizqi home">
+        <Link className="wordmark" href="/" aria-label="Apriliadna Shindya Salasa home">
           ANR<span>.</span>
         </Link>
         <p className="eyebrow">MESSAGE / RECEIVED</p>

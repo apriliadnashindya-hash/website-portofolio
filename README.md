@@ -1,6 +1,6 @@
-# Akbar Nur Rizqi — Portfolio
+﻿# Apriliadna Shindya Salasa - Portfolio
 
-English-only dark portfolio website for [akbarnurrizqi.dev](https://akbarnurrizqi.dev), with live content loaded from Google Sheets and continuous deployment through Netlify.
+Pastel portfolio website, with live content loaded from Google Sheets and continuous deployment through Netlify.
 
 ## Local development
 
@@ -23,3 +23,4 @@ To attach supporting evidence to an experience entry, add `evidence_label` and `
 Import this repository in Netlify. The root `netlify.toml` contains the build settings. Netlify's deployment URL is used automatically for social metadata. You can override it with `NEXT_PUBLIC_SITE_URL` when using a custom domain.
 
 The contact form uses Netlify Forms and requires no paid backend. Submissions appear in the Netlify dashboard.
+

@@ -1,0 +1,4 @@
+﻿"id","title","icon_key","short_description","sort_order","published"
+"srv_1","Statistical Analysis","chart-bar","Panel data regression, survey sampling, and decision analysis to uncover the factors behind real-world outcomes.","1","TRUE"
+"srv_2","Data Visualization & Dashboards","eye","Excel and Power BI dashboards and infographics that make workforce, public, and business data easy to understand.","2","TRUE"
+"srv_3","Data Management & Reporting","cpu","Organizing, cleaning, and summarizing records into clear reports that support planning and decision making.","3","TRUE"
