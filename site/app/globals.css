@@ -10,10 +10,9 @@
   --faint: #705c9a;
   --line: #d9c0f7;
   --line-bright: #b68df0;
-  --mint: #db2777;
-  --mint-dark: #7c3aed;
+  --mint: #c8377c;
+  --mint-dark: #5b2c86;
   --amber: #2563eb;
-  --unicorn-grad: linear-gradient(135deg, #ec4899 0%, #8b5cf6 52%, #38bdf8 100%);
   --content: 1380px;
 }
 
@@ -43,11 +42,11 @@ body {
 }
 
 body::before {
-  background: linear-gradient(90deg, #ec4899, #8b5cf6, #38bdf8);
+  background: var(--mint);
   content: "";
-  height: 3px;
+  height: 2px;
   left: 0;
-  opacity: 0.9;
+  opacity: 0.75;
   pointer-events: none;
   position: fixed;
   top: 0;
@@ -299,16 +298,17 @@ img {
 }
 
 .button-primary {
-  background: var(--unicorn-grad);
-  border-color: transparent;
-  box-shadow: 0 10px 24px rgba(139, 92, 246, 0.3);
+  background: var(--mint);
+  border-color: var(--mint);
+  box-shadow: 0 4px 12px rgba(30, 16, 56, 0.12);
   color: #ffffff;
 }
 
 .button-primary:hover,
 .button-primary:focus-visible {
-  background: linear-gradient(135deg, #db2777 0%, #7c3aed 52%, #2563eb 100%);
-  box-shadow: 0 14px 28px rgba(219, 39, 119, 0.35);
+  background: var(--mint-dark);
+  border-color: var(--mint-dark);
+  box-shadow: 0 6px 16px rgba(30, 16, 56, 0.16);
   color: #ffffff;
 }
 
@@ -636,22 +636,28 @@ img {
 }
 
 .filter-button {
-  background: transparent;
-  border: 1px solid var(--line);
+  background: #ffffff;
+  border: 1px solid var(--line-bright);
   border-radius: 999px;
-  color: var(--muted);
+  color: var(--ink);
   cursor: pointer;
-  font-size: 0.7rem;
-  padding: 10px 14px;
-  transition: all 180ms ease;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease;
 }
 
 .filter-button:hover,
-.filter-button:focus-visible,
+.filter-button:focus-visible {
+  background: var(--canvas-soft);
+  border-color: var(--mint-dark);
+  color: var(--ink);
+}
+
 .filter-button.active {
   background: var(--mint-dark);
-  border-color: rgba(200, 150, 235, 0.35);
-  color: var(--mint);
+  border-color: var(--mint-dark);
+  color: #ffffff;
 }
 
 .projects-grid {
@@ -839,14 +845,15 @@ img {
 }
 
 .project-link-primary {
-  background: var(--unicorn-grad);
-  border-color: transparent;
+  background: var(--mint);
+  border-color: var(--mint);
   color: #ffffff;
 }
 
 .project-link-primary:hover,
 .project-link-primary:focus-visible {
-  background: linear-gradient(135deg, #db2777 0%, #7c3aed 52%, #2563eb 100%);
+  background: var(--mint-dark);
+  border-color: var(--mint-dark);
   color: #ffffff;
 }
 
