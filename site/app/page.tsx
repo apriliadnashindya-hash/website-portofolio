@@ -277,29 +277,29 @@ export default function Home() {
                 <img src={imageUrl} alt={profile.full_name} />
               ) : (
                 <div className="monogram" aria-hidden="true">
-                  <span>A</span>
-                  <span>R</span>
+                  <span>S</span>
+                  <span>S</span>
                 </div>
               )}
               <div className="scan-line" />
-              <p>CV / DATASET / 001</p>
+              <p>DATA / STATS / 001</p>
             </div>
             <div className="status-line">
               <span className="status-dot" />
               {profile.availability_text || "Open to opportunities"}
             </div>
             <div className="metric metric-main">
-              <strong>99.55%</strong>
-              <span>validation accuracy</span>
+              <strong>92.42%</strong>
+              <span>Adjusted R² (Panel FEM)</span>
             </div>
             <div className="metric-row">
               <div className="metric compact">
-                <strong>600K+</strong>
-                <span>records analyzed</span>
+                <strong>175</strong>
+                <span>panel observations</span>
               </div>
               <div className="metric compact">
-                <strong>4.8+</strong>
-                <span>mentor rating</span>
+                <strong>35</strong>
+                <span>regencies &amp; cities</span>
               </div>
             </div>
           </aside>
