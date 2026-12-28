@@ -290,12 +290,12 @@ export default function Home() {
             </div>
             <div className="metric metric-main">
               <strong>92.42%</strong>
-              <span>Adjusted R² (Panel FEM)</span>
+              <span>Adjusted R²</span>
             </div>
             <div className="metric-row">
               <div className="metric compact">
                 <strong>175</strong>
-                <span>panel observations</span>
+                <span>observations</span>
               </div>
               <div className="metric compact">
                 <strong>35</strong>
